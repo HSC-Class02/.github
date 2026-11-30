@@ -390,18 +390,6 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/BYW_portfolio" title="Portfolio Code · BYW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
-    <!-- Apple-jun -->
-    <tr>
-      <td align="center">미확인</td>
-      <td>기업명 미확인<br><sub>Apple-jun · 저장소 비어 있음</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/Apple-jun" title="Repository 열기 · Apple-jun"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
     <!-- EJ_SNUH -->
     <tr>
       <td align="center"><a href="https://github.com/eunjeong1900" title="@eunjeong1900"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F328918677%3Fv%3D4&amp;w=96&amp;h=96&amp;fit=cover&amp;mask=circle&amp;output=png" alt="@eunjeong1900" width="32" height="32"></a></td>
@@ -888,18 +876,6 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/YW_KNHANES" title="Open repository · YW_KNHANES"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center">Not registered</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/BYW_portfolio" title="Portfolio Code · BYW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-    </tr>
-    <!-- Apple-jun -->
-    <tr>
-      <td align="center">Unconfirmed</td>
-      <td>Company unconfirmed<br><sub>Apple-jun · Empty repository</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/Apple-jun" title="Open repository · Apple-jun"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
       <td>&nbsp;</td>
     </tr>
     <!-- EJ_SNUH -->
