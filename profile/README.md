@@ -108,9 +108,9 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>SK하이닉스</td>
       <td align="center"><a href="https://github.com/HSC-Class02/dart-park-jung-won" title="Repository 열기 · dart-park-jung-won"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/dart-park-jung-won/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>대한민국 관광사업체 통계</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/sightseeing_-" title="Repository 열기 · sightseeing_-"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
+      <td align="center">미등록</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/park-jung-wom_portfolio" title="Portfolio Code · park-jung-wom_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://park-jung-wom-portfolio.vercel.app" title="Portfolio · park-jung-wom_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -156,9 +156,9 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>SK하이닉스</td>
       <td align="center"><a href="https://github.com/HSC-Class02/jh_skhynix" title="Repository 열기 · jh_skhynix"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/jh_skhynix/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>암종별 발생 현황</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/ajh_cancer" title="Repository 열기 · ajh_cancer"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
+      <td align="center">미등록</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
     </tr>
@@ -312,9 +312,9 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>삼성전자</td>
       <td align="center"><a href="https://github.com/HSC-Class02/sujeong_samsung" title="Repository 열기 · sujeong_samsung"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/sujeong_samsung/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>연도별 건강보험 진료비</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/ksj_medical-expenses" title="Repository 열기 · ksj_medical-expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
+      <td align="center">미등록</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/sujeong_portfolio" title="Portfolio Code · sujeong_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -324,9 +324,9 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>이마트</td>
       <td align="center"><a href="https://github.com/HSC-Class02/sy_emart" title="Repository 열기 · sy_emart"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/sy_emart/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>고령 1인 가구·장기요양서비스 현황</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/ysy_LTC" title="Repository 열기 · ysy_LTC"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
+      <td align="center">미등록</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/siyun_portfolio" title="Portfolio Code · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://vercel.com/sadzxc706-2000/siyun-portfolio" title="Vercel 관리 · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Vercel 관리" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -351,7 +351,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/jyb_portfolio" title="Portfolio Code · jyb_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
     <!-- ys_SEERS -->
@@ -531,21 +531,16 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
 
 | Repository | 작성자 |
 | --- | --- |
-| [ajh_cancer](https://github.com/HSC-Class02/ajh_cancer) | 미확인 |
 | [CH-Kr-cancer-analysis](https://github.com/HSC-Class02/CH-Kr-cancer-analysis) | 미확인 |
-| [jyb_portfolio](https://github.com/HSC-Class02/jyb_portfolio) | 미확인 |
 | 🔒 [JYP_startup-closure-rate](https://github.com/HSC-Class02/JYP_startup-closure-rate) | 미확인 |
 | [ksb_thyroid-cancer](https://github.com/HSC-Class02/ksb_thyroid-cancer) | 미확인 |
 | [ksh_WHO-oral-health](https://github.com/HSC-Class02/ksh_WHO-oral-health) | 미확인 |
-| [ksj_medical-expenses](https://github.com/HSC-Class02/ksj_medical-expenses) | 미확인 |
 | 🔒 [kyu-ahn_inbody](https://github.com/HSC-Class02/kyu-ahn_inbody) | 미확인 |
 | [LJY_OBESITY](https://github.com/HSC-Class02/LJY_OBESITY) | 미확인 |
 | [Psh_caries](https://github.com/HSC-Class02/Psh_caries) | 미확인 |
 | [seokjun_bang_disability](https://github.com/HSC-Class02/seokjun_bang_disability) | 미확인 |
-| [sightseeing_-](https://github.com/HSC-Class02/sightseeing_-) | 미확인 |
 | [SJS-](https://github.com/HSC-Class02/SJS-) | 미확인 |
 | [SJS-Trends-in-Mental-Health-Sleep-and-Stress---Related-Indicators](https://github.com/HSC-Class02/SJS-Trends-in-Mental-Health-Sleep-and-Stress---Related-Indicators) | 미확인 |
-| [ysy_LTC](https://github.com/HSC-Class02/ysy_LTC) | 미확인 |
 | [YW_KNHANES](https://github.com/HSC-Class02/YW_KNHANES) | 미확인 |
 
 
@@ -690,9 +685,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>SK hynix</td>
       <td align="center"><a href="https://github.com/HSC-Class02/dart-park-jung-won" title="Open repository · dart-park-jung-won"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/dart-park-jung-won/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>Tourism business statistics in Korea</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/sightseeing_-" title="Open repository · sightseeing_-"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
+      <td align="center">Not registered</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/park-jung-wom_portfolio" title="Portfolio Code · park-jung-wom_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://park-jung-wom-portfolio.vercel.app" title="Portfolio · park-jung-wom_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -738,9 +733,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>SK hynix</td>
       <td align="center"><a href="https://github.com/HSC-Class02/jh_skhynix" title="Open repository · jh_skhynix"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/jh_skhynix/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>Cancer incidence by cancer type</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/ajh_cancer" title="Open repository · ajh_cancer"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
+      <td align="center">Not registered</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
     </tr>
@@ -894,9 +889,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>Samsung Electronics</td>
       <td align="center"><a href="https://github.com/HSC-Class02/sujeong_samsung" title="Open repository · sujeong_samsung"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/sujeong_samsung/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>Annual health insurance medical expenditure</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/ksj_medical-expenses" title="Open repository · ksj_medical-expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
+      <td align="center">Not registered</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/sujeong_portfolio" title="Portfolio Code · sujeong_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -906,9 +901,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>E-Mart</td>
       <td align="center"><a href="https://github.com/HSC-Class02/sy_emart" title="Open repository · sy_emart"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/sy_emart/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>Older one-person households and long-term care services</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/ysy_LTC" title="Open repository · ysy_LTC"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
+      <td align="center">Not registered</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/siyun_portfolio" title="Portfolio Code · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://vercel.com/sadzxc706-2000/siyun-portfolio" title="Vercel 관리 · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Vercel 관리" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -933,7 +928,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/jyb_portfolio" title="Portfolio Code · jyb_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
     <!-- ys_SEERS -->
@@ -1113,21 +1108,16 @@ The repositories below had no commits when checked, so their authors could not b
 
 | Repository | Author |
 | --- | --- |
-| [ajh_cancer](https://github.com/HSC-Class02/ajh_cancer) | Unconfirmed |
 | [CH-Kr-cancer-analysis](https://github.com/HSC-Class02/CH-Kr-cancer-analysis) | Unconfirmed |
-| [jyb_portfolio](https://github.com/HSC-Class02/jyb_portfolio) | Unconfirmed |
 | 🔒 [JYP_startup-closure-rate](https://github.com/HSC-Class02/JYP_startup-closure-rate) | Unconfirmed |
 | [ksb_thyroid-cancer](https://github.com/HSC-Class02/ksb_thyroid-cancer) | Unconfirmed |
 | [ksh_WHO-oral-health](https://github.com/HSC-Class02/ksh_WHO-oral-health) | Unconfirmed |
-| [ksj_medical-expenses](https://github.com/HSC-Class02/ksj_medical-expenses) | Unconfirmed |
 | 🔒 [kyu-ahn_inbody](https://github.com/HSC-Class02/kyu-ahn_inbody) | Unconfirmed |
 | [LJY_OBESITY](https://github.com/HSC-Class02/LJY_OBESITY) | Unconfirmed |
 | [Psh_caries](https://github.com/HSC-Class02/Psh_caries) | Unconfirmed |
 | [seokjun_bang_disability](https://github.com/HSC-Class02/seokjun_bang_disability) | Unconfirmed |
-| [sightseeing_-](https://github.com/HSC-Class02/sightseeing_-) | Unconfirmed |
 | [SJS-](https://github.com/HSC-Class02/SJS-) | Unconfirmed |
 | [SJS-Trends-in-Mental-Health-Sleep-and-Stress---Related-Indicators](https://github.com/HSC-Class02/SJS-Trends-in-Mental-Health-Sleep-and-Stress---Related-Indicators) | Unconfirmed |
-| [ysy_LTC](https://github.com/HSC-Class02/ysy_LTC) | Unconfirmed |
 | [YW_KNHANES](https://github.com/HSC-Class02/YW_KNHANES) | Unconfirmed |
 
 
