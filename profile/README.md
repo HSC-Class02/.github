@@ -402,42 +402,6 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>&nbsp;</td>
       <td>&nbsp;</td>
     </tr>
-    <!-- seokjun_skhynix1 -->
-    <tr>
-      <td align="center">미확인</td>
-      <td>기업명 미확인<br><sub>seokjun_skhynix1 · 저장소 비어 있음</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/seokjun_skhynix1" title="Repository 열기 · seokjun_skhynix1"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
-    <!-- sh_neobiotech -->
-    <tr>
-      <td align="center">미확인</td>
-      <td>기업명 미확인<br><sub>sh_neobiotech · 저장소 비어 있음</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/sh_neobiotech" title="Repository 열기 · sh_neobiotech"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
-    <!-- sj_samsung -->
-    <tr>
-      <td align="center">미확인</td>
-      <td>기업명 미확인<br><sub>sj_samsung · 저장소 비어 있음</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/sj_samsung" title="Repository 열기 · sj_samsung"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
   </tbody>
 </table>
 
@@ -884,42 +848,6 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>SNUH</td>
       <td align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Open repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center">Not yet deployed</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
-    <!-- seokjun_skhynix1 -->
-    <tr>
-      <td align="center">Unconfirmed</td>
-      <td>Company unconfirmed<br><sub>seokjun_skhynix1 · Empty repository</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/seokjun_skhynix1" title="Open repository · seokjun_skhynix1"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
-    <!-- sh_neobiotech -->
-    <tr>
-      <td align="center">Unconfirmed</td>
-      <td>Company unconfirmed<br><sub>sh_neobiotech · Empty repository</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/sh_neobiotech" title="Open repository · sh_neobiotech"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-    </tr>
-    <!-- sj_samsung -->
-    <tr>
-      <td align="center">Unconfirmed</td>
-      <td>Company unconfirmed<br><sub>sj_samsung · Empty repository</sub></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/sj_samsung" title="Open repository · sj_samsung"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
