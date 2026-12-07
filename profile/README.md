@@ -278,7 +278,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://hsc-class02.github.io/seokjun_skhynix/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td>2025 장애인 통계</td>
       <td align="center"><a href="https://github.com/HSC-Class02/seokjun_bang_disability" title="Repository 열기 · seokjun_bang_disability"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/seokjun_bang_disability/actions/runs/46347894369" title="배포 실패 · 실행 기록 확인">배포 미완료</a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/seokjun_bang_disability/" title="Dashboard · seokjun_bang_disability"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · seokjun_bang_disability" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/seokjoun_portfolio" title="Portfolio Code · seokjoun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://seokjounportfolio.vercel.app" title="Portfolio · seokjoun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -374,7 +374,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://hsc-class02.github.io/yw_samsung/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td>노인 우울증·사회적 고립</td>
       <td align="center"><a href="https://github.com/HSC-Class02/CYW_0410" title="Repository 열기 · CYW_0410"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
+      <td align="center"><a href="https://hsc-class02.github.io/CYW_0410/dashboard.html" title="Dashboard · CYW_0410"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · CYW_0410" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/YW_portfolio" title="Portfolio Code · YW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://yw-portfolio-two.vercel.app/?utm_source=chatgpt.com" title="Portfolio · YW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -727,7 +727,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://hsc-class02.github.io/seokjun_skhynix/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td>2025 disability statistics</td>
       <td align="center"><a href="https://github.com/HSC-Class02/seokjun_bang_disability" title="Open repository · seokjun_bang_disability"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center"><a href="https://github.com/HSC-Class02/seokjun_bang_disability/actions/runs/46347894369" title="Deployment failed · View workflow run">Deployment incomplete</a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/seokjun_bang_disability/" title="Dashboard · seokjun_bang_disability"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · seokjun_bang_disability" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/seokjoun_portfolio" title="Portfolio Code · seokjoun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://seokjounportfolio.vercel.app" title="Portfolio · seokjoun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
@@ -823,7 +823,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://hsc-class02.github.io/yw_samsung/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td>Older-adult depression and social isolation</td>
       <td align="center"><a href="https://github.com/HSC-Class02/CYW_0410" title="Open repository · CYW_0410"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
+      <td align="center"><a href="https://hsc-class02.github.io/CYW_0410/dashboard.html" title="Dashboard · CYW_0410"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · CYW_0410" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/YW_portfolio" title="Portfolio Code · YW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://yw-portfolio-two.vercel.app/?utm_source=chatgpt.com" title="Portfolio · YW_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td>&nbsp;</td>
     </tr>
