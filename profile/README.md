@@ -122,8 +122,8 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://hsc-class02.github.io/EJ_GC-MediAI/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td>국민건강영양조사 당뇨병 유병률</td>
       <td align="center"><a href="https://github.com/HSC-Class02/HEJ_diabetes" title="Repository 열기 · HEJ_diabetes"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://hsc-class02.github.io/HEJ_diabetes/" title="Dashboard · HEJ_diabetes"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · HEJ_diabetes" width="28" height="28"></a></td>
+      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/Eunjeong_Portfolio" title="Portfolio Code · Eunjeong_Portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code · Eunjeong_Portfolio" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://eunjeongportfolio.vercel.app/" title="Portfolio · 한은정"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio · 한은정" width="28" height="28"></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/%EC%9D%80%EC%A0%95-%ED%95%9C-b76827432/" title="한은정 LinkedIn · @eunjeong1900"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 한은정" width="28" height="28"></a></td>
     </tr>
     <!-- HN_SD.BIO -->
@@ -399,7 +399,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/Eunjeong_Portfolio" title="Portfolio Code · Eunjeong_Portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code · Eunjeong_Portfolio" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://eunjeongportfolio.vercel.app/" title="Portfolio · 한은정"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio · 한은정" width="28" height="28"></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/%EC%9D%80%EC%A0%95-%ED%95%9C-b76827432/" title="한은정 LinkedIn · @eunjeong1900"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 한은정" width="28" height="28"></a></td>
     </tr>
   </tbody>
@@ -571,8 +571,8 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://hsc-class02.github.io/EJ_GC-MediAI/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td>KNHANES diabetes prevalence</td>
       <td align="center"><a href="https://github.com/HSC-Class02/HEJ_diabetes" title="Open repository · HEJ_diabetes"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://hsc-class02.github.io/HEJ_diabetes/" title="Dashboard · HEJ_diabetes"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · HEJ_diabetes" width="28" height="28"></a></td>
+      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/Eunjeong_Portfolio" title="Portfolio Code · Eunjeong_Portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code · Eunjeong_Portfolio" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://eunjeongportfolio.vercel.app/" title="Portfolio · 한은정"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio · 한은정" width="28" height="28"></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/%EC%9D%80%EC%A0%95-%ED%95%9C-b76827432/" title="한은정 LinkedIn · @eunjeong1900"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 한은정" width="28" height="28"></a></td>
     </tr>
     <!-- HN_SD.BIO -->
@@ -848,7 +848,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/Eunjeong_Portfolio" title="Portfolio Code · Eunjeong_Portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code · Eunjeong_Portfolio" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://eunjeongportfolio.vercel.app/" title="Portfolio · 한은정"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio · 한은정" width="28" height="28"></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/%EC%9D%80%EC%A0%95-%ED%95%9C-b76827432/" title="한은정 LinkedIn · @eunjeong1900"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 한은정" width="28" height="28"></a></td>
     </tr>
   </tbody>
