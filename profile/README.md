@@ -713,9 +713,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>Seegene</td>
       <td align="center"><a href="https://github.com/HSC-Class02/SE_Seegene" title="Open repository · SE_Seegene"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://HSC-Class02.github.io/SE_Seegene/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td>Weekly vigorous physical activity participation rate (3+ days)</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/HSE_Physical-Activity" title="Open repository · HSE_Physical-Activity"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/HSE_Physical-Activity/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/seongeun_portfolio" title="Portfolio Code · seongeun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://seongeunportfolio-ten.vercel.app" title="Portfolio · seongeun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td align="center"><a href="https://www.linkedin.com/in/%EC%84%B1%EC%9D%80-%ED%97%88-1a27b5432/" title="허성은 LinkedIn · @Seongeun-02"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 허성은" width="28" height="28"></a></td>
     </tr>
