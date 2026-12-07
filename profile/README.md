@@ -88,7 +88,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/CH-Kr-cancer-analysis" title="Repository 열기 · CH-Kr-cancer-analysis"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center">미등록</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%ED%99%98-%EC%B5%9C-28866a434/" title="최환 LinkedIn · @choi-HUB1234"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 최환" width="28" height="28"></a></td>
     </tr>
     <!-- csh_sam -->
     <tr>
@@ -148,7 +148,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/khy_korea-pertussis-trends" title="Repository 열기 · khy_korea-pertussis-trends"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/khy_korea-pertussis-trends/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/kimhayan_portfolio" title="Portfolio Code · kimhayan_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://kimhayanportfolio.vercel.app" title="Portfolio · kimhayan_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%ED%95%98%EC%96%80-%EA%B9%80-6207b8432/" title="김하얀 LinkedIn · @kimkimhayan227-tech"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 김하얀" width="28" height="28"></a></td>
     </tr>
     <!-- jh_skhynix -->
     <tr>
@@ -196,7 +196,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/JWS_AirQuality" title="Repository 열기 · JWS_AirQuality"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JWS_AirQuality/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/jws_portfolio" title="Portfolio Code · jws_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jwsportfolio.vercel.app" title="Portfolio · jws_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/jongwan-song-9919b3434/" title="송종완 LinkedIn · @kimgongfly-lab"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 송종완" width="28" height="28"></a></td>
     </tr>
     <!-- JY_SAMSUNG -->
     <tr>
@@ -208,7 +208,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_OBESITY" title="Repository 열기 · LJY_OBESITY"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/LJY_OBESITY/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/JAEYOUNG_portfolio" title="Portfolio Code · JAEYOUNG_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jaeyoungportfolio.vercel.app/" title="Portfolio · JAEYOUNG_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%9E%AC%EC%98%81-%EC%9D%B4-986832432/" title="이재영 LinkedIn · @jy-117-02"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 이재영" width="28" height="28"></a></td>
     </tr>
     <!-- ms_samsung -->
     <tr>
@@ -268,7 +268,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/HSE_Physical-Activity" title="Repository 열기 · HSE_Physical-Activity"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/HSE_Physical-Activity/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/seongeun_portfolio" title="Portfolio Code · seongeun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://seongeunportfolio-ten.vercel.app" title="Portfolio · seongeun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%84%B1%EC%9D%80-%ED%97%88-1a27b5432/" title="허성은 LinkedIn · @Seongeun-02"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 허성은" width="28" height="28"></a></td>
     </tr>
     <!-- seokjun_skhynix -->
     <tr>
@@ -316,7 +316,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/ksj_medical-expenses" title="Repository 열기 · ksj_medical-expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://ksj-medical-expenses.vercel.app" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/sujeong_portfolio" title="Portfolio Code · sujeong_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%88%98%EC%A0%95-%EA%B0%95-41a8a1432/" title="강수정 LinkedIn · @07sujeong-jpg"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 강수정" width="28" height="28"></a></td>
     </tr>
     <!-- sy_emart -->
     <tr>
@@ -328,7 +328,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/ysy_LTC" title="Repository 열기 · ysy_LTC"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://siyun-portfolio-rho.vercel.app/caregap.html" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/siyun_portfolio" title="Portfolio Code · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://vercel.com/sadzxc706-2000/siyun-portfolio" title="Vercel 관리 · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Vercel 관리" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%8B%9C%EC%9C%A4-%EC%96%91-59282b432/" title="양시윤 LinkedIn · @sadzxc706-sketch"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 양시윤" width="28" height="28"></a></td>
     </tr>
     <!-- wj-SONOsquare -->
     <tr>
@@ -364,7 +364,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://github.com/HSC-Class02/pys_keyword" title="Repository 열기 · pys_keyword"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/pys_keyword/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/ys_portfolio" title="Portfolio Code · ys_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://ysportfolio-six.vercel.app" title="Portfolio · ys_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%98%81%EC%84%9C-%EB%B0%95-7b27b5432/" title="박영서 LinkedIn · @pys1234567890"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 박영서" width="28" height="28"></a></td>
     </tr>
     <!-- yw_samsung -->
     <tr>
@@ -537,7 +537,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/CH-Kr-cancer-analysis" title="Open repository · CH-Kr-cancer-analysis"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center">Not registered</td>
       <td>&nbsp;</td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%ED%99%98-%EC%B5%9C-28866a434/" title="최환 LinkedIn · @choi-HUB1234"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 최환" width="28" height="28"></a></td>
     </tr>
     <!-- csh_sam -->
     <tr>
@@ -597,7 +597,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/khy_korea-pertussis-trends" title="Open repository · khy_korea-pertussis-trends"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/khy_korea-pertussis-trends/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/kimhayan_portfolio" title="Portfolio Code · kimhayan_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://kimhayanportfolio.vercel.app" title="Portfolio · kimhayan_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%ED%95%98%EC%96%80-%EA%B9%80-6207b8432/" title="김하얀 LinkedIn · @kimkimhayan227-tech"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 김하얀" width="28" height="28"></a></td>
     </tr>
     <!-- jh_skhynix -->
     <tr>
@@ -645,7 +645,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/JWS_AirQuality" title="Open repository · JWS_AirQuality"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JWS_AirQuality/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/jws_portfolio" title="Portfolio Code · jws_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jwsportfolio.vercel.app" title="Portfolio · jws_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/jongwan-song-9919b3434/" title="송종완 LinkedIn · @kimgongfly-lab"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 송종완" width="28" height="28"></a></td>
     </tr>
     <!-- JY_SAMSUNG -->
     <tr>
@@ -657,7 +657,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_OBESITY" title="Open repository · LJY_OBESITY"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/LJY_OBESITY/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/JAEYOUNG_portfolio" title="Portfolio Code · JAEYOUNG_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jaeyoungportfolio.vercel.app/" title="Portfolio · JAEYOUNG_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%9E%AC%EC%98%81-%EC%9D%B4-986832432/" title="이재영 LinkedIn · @jy-117-02"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 이재영" width="28" height="28"></a></td>
     </tr>
     <!-- ms_samsung -->
     <tr>
@@ -717,7 +717,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>&nbsp;</td>
       <td>&nbsp;</td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/seongeun_portfolio" title="Portfolio Code · seongeun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://seongeunportfolio-ten.vercel.app" title="Portfolio · seongeun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%84%B1%EC%9D%80-%ED%97%88-1a27b5432/" title="허성은 LinkedIn · @Seongeun-02"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 허성은" width="28" height="28"></a></td>
     </tr>
     <!-- seokjun_skhynix -->
     <tr>
@@ -765,7 +765,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/ksj_medical-expenses" title="Open repository · ksj_medical-expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://ksj-medical-expenses.vercel.app" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/sujeong_portfolio" title="Portfolio Code · sujeong_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%88%98%EC%A0%95-%EA%B0%95-41a8a1432/" title="강수정 LinkedIn · @07sujeong-jpg"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 강수정" width="28" height="28"></a></td>
     </tr>
     <!-- sy_emart -->
     <tr>
@@ -777,7 +777,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/ysy_LTC" title="Open repository · ysy_LTC"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://siyun-portfolio-rho.vercel.app/caregap.html" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/siyun_portfolio" title="Portfolio Code · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://vercel.com/sadzxc706-2000/siyun-portfolio" title="Vercel 관리 · siyun_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Vercel 관리" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%8B%9C%EC%9C%A4-%EC%96%91-59282b432/" title="양시윤 LinkedIn · @sadzxc706-sketch"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 양시윤" width="28" height="28"></a></td>
     </tr>
     <!-- wj-SONOsquare -->
     <tr>
@@ -813,7 +813,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://github.com/HSC-Class02/pys_keyword" title="Open repository · pys_keyword"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/pys_keyword/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/ys_portfolio" title="Portfolio Code · ys_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://ysportfolio-six.vercel.app" title="Portfolio · ys_portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
-      <td>&nbsp;</td>
+      <td align="center"><a href="https://www.linkedin.com/in/%EC%98%81%EC%84%9C-%EB%B0%95-7b27b5432/" title="박영서 LinkedIn · @pys1234567890"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 박영서" width="28" height="28"></a></td>
     </tr>
     <!-- yw_samsung -->
     <tr>
