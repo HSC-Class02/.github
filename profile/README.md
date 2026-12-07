@@ -86,7 +86,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://hsc-class02.github.io/CH_HD/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td>청년층 암 발생 통계</td>
       <td align="center"><a href="https://github.com/HSC-Class02/CH-Kr-cancer-analysis" title="Repository 열기 · CH-Kr-cancer-analysis"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">미등록</td>
+      <td align="center"><a href="https://hsc-class02.github.io/CH-Kr-cancer-analysis/dashboard-20261207.html" title="Dashboard · CH-Kr-cancer-analysis"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · CH-Kr-cancer-analysis" width="28" height="28"></a></td>
       <td>&nbsp;</td>
       <td align="center"><a href="https://www.linkedin.com/in/%ED%99%98-%EC%B5%9C-28866a434/" title="최환 LinkedIn · @choi-HUB1234"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 최환" width="28" height="28"></a></td>
     </tr>
@@ -535,7 +535,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://hsc-class02.github.io/CH_HD/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td>Cancer incidence among young people</td>
       <td align="center"><a href="https://github.com/HSC-Class02/CH-Kr-cancer-analysis" title="Open repository · CH-Kr-cancer-analysis"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not registered</td>
+      <td align="center"><a href="https://hsc-class02.github.io/CH-Kr-cancer-analysis/dashboard-20261207.html" title="Dashboard · CH-Kr-cancer-analysis"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · CH-Kr-cancer-analysis" width="28" height="28"></a></td>
       <td>&nbsp;</td>
       <td align="center"><a href="https://www.linkedin.com/in/%ED%99%98-%EC%B5%9C-28866a434/" title="최환 LinkedIn · @choi-HUB1234"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 최환" width="28" height="28"></a></td>
     </tr>
