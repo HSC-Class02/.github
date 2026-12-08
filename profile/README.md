@@ -48,9 +48,9 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>LS전선</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_LScns" title="Repository 열기 · JY_LScns"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_LScns/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td rowspan="3">&nbsp;</td>
-      <td rowspan="3">&nbsp;</td>
-      <td rowspan="3">&nbsp;</td>
+      <td rowspan="3">서울대학교병원</td>
+      <td rowspan="3" align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · EJ_SNUH" width="28" height="28"></a></td>
+      <td rowspan="3" align="center"><a href="https://hsc-class02.github.io/EJ_SNUH/" title="Dashboard · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · EJ_SNUH" width="28" height="28"></a></td>
       <td rowspan="3" align="center" width="72" nowrap><a href="https://github.com/HSC-Class01/jeeyoun_portfolio" title="Portfolio Code · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jinawinwin.vercel.app/" title="Portfolio · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td rowspan="3" align="center"><a href="https://www.linkedin.com/in/jinawinwin/" title="수업목표 LinkedIn · @jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 수업목표" width="28" height="28"></a></td>
     </tr>
@@ -391,17 +391,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>&nbsp;</td>
     </tr>
     <!-- EJ_SNUH -->
-    <tr>
-      <td align="center"><a href="https://github.com/eunjeong1900" title="@eunjeong1900"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F328918677%3Fv%3D4&amp;w=96&amp;h=96&amp;fit=cover&amp;mask=circle&amp;output=png" alt="@eunjeong1900" width="32" height="32"></a></td>
-      <td>서울대학교병원</td>
-      <td align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository 열기 · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
-      <td align="center">배포 전</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/Eunjeong_Portfolio" title="Portfolio Code · Eunjeong_Portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code · Eunjeong_Portfolio" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://eunjeongportfolio.vercel.app/" title="Portfolio · 한은정"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio · 한은정" width="28" height="28"></a></td>
-      <td align="center"><a href="https://www.linkedin.com/in/%EC%9D%80%EC%A0%95-%ED%95%9C-b76827432/" title="한은정 LinkedIn · @eunjeong1900"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 한은정" width="28" height="28"></a></td>
-    </tr>
+    
   </tbody>
 </table>
 
@@ -497,9 +487,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>LS Cable &amp; System</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_LScns" title="Open repository · JY_LScns"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_LScns/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td rowspan="3">&nbsp;</td>
-      <td rowspan="3">&nbsp;</td>
-      <td rowspan="3">&nbsp;</td>
+      <td rowspan="3">Seoul National University Hospital</td>
+      <td rowspan="3" align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · EJ_SNUH" width="28" height="28"></a></td>
+      <td rowspan="3" align="center"><a href="https://hsc-class02.github.io/EJ_SNUH/" title="Dashboard · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · EJ_SNUH" width="28" height="28"></a></td>
       <td rowspan="3" align="center" width="72" nowrap><a href="https://github.com/HSC-Class01/jeeyoun_portfolio" title="Portfolio Code · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jinawinwin.vercel.app/" title="Portfolio · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td rowspan="3" align="center"><a href="https://www.linkedin.com/in/jinawinwin/" title="수업목표 LinkedIn · @jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 수업목표" width="28" height="28"></a></td>
     </tr>
@@ -840,17 +830,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>&nbsp;</td>
     </tr>
     <!-- EJ_SNUH -->
-    <tr>
-      <td align="center"><a href="https://github.com/eunjeong1900" title="@eunjeong1900"><img src="https://wsrv.nl/?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F328918677%3Fv%3D4&amp;w=96&amp;h=96&amp;fit=cover&amp;mask=circle&amp;output=png" alt="@eunjeong1900" width="32" height="32"></a></td>
-      <td>SNUH</td>
-      <td align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Open repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
-      <td align="center">Not yet deployed</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td>&nbsp;</td>
-      <td align="center" width="72" nowrap><a href="https://github.com/HSC-Class02/Eunjeong_Portfolio" title="Portfolio Code · Eunjeong_Portfolio"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code · Eunjeong_Portfolio" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://eunjeongportfolio.vercel.app/" title="Portfolio · 한은정"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio · 한은정" width="28" height="28"></a></td>
-      <td align="center"><a href="https://www.linkedin.com/in/%EC%9D%80%EC%A0%95-%ED%95%9C-b76827432/" title="한은정 LinkedIn · @eunjeong1900"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 한은정" width="28" height="28"></a></td>
-    </tr>
+    
   </tbody>
 </table>
 
