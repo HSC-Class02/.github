@@ -59,7 +59,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>대한전선</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_taihan" title="Repository 열기 · JY_taihan"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_taihan/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td>국민건강보험 의료비 통계</td>
+      <td>의료비 통계</td>
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses" title="Repository · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · LJY_medical_expenses" width="28" height="28"></a></td>
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses/raw/refs/heads/main/index.html" title="대시보드 HTML 다운로드 · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="대시보드 HTML 다운로드 · LJY_medical_expenses" width="28" height="28"></a></td>
     </tr>
@@ -504,7 +504,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>Taihan Cable &amp; Solution</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_taihan" title="Open repository · JY_taihan"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_taihan/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td>National Health Insurance medical expenses</td>
+      <td>Medical expenditure statistics</td>
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses" title="Repository · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · LJY_medical_expenses" width="28" height="28"></a></td>
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses/raw/refs/heads/main/index.html" title="Dashboard HTML download · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard HTML download · LJY_medical_expenses" width="28" height="28"></a></td>
     </tr>
