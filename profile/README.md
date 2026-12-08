@@ -48,9 +48,9 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>LS전선</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_LScns" title="Repository 열기 · JY_LScns"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_LScns/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
-      <td rowspan="3">서울대학교병원</td>
-      <td rowspan="3" align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · EJ_SNUH" width="28" height="28"></a></td>
-      <td rowspan="3" align="center"><a href="https://hsc-class02.github.io/EJ_SNUH/" title="Dashboard · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · EJ_SNUH" width="28" height="28"></a></td>
+      <td>서울대학교병원</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · EJ_SNUH" width="28" height="28"></a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/EJ_SNUH/" title="Dashboard · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · EJ_SNUH" width="28" height="28"></a></td>
       <td rowspan="3" align="center" width="72" nowrap><a href="https://github.com/HSC-Class01/jeeyoun_portfolio" title="Portfolio Code · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jinawinwin.vercel.app/" title="Portfolio · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td rowspan="3" align="center"><a href="https://www.linkedin.com/in/jinawinwin/" title="수업목표 LinkedIn · @jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 수업목표" width="28" height="28"></a></td>
     </tr>
@@ -59,12 +59,18 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td>대한전선</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_taihan" title="Repository 열기 · JY_taihan"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_taihan/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
+      <td>국민건강보험 의료비 통계</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses" title="Repository · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · LJY_medical_expenses" width="28" height="28"></a></td>
+      <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses/raw/refs/heads/main/index.html" title="대시보드 HTML 다운로드 · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="대시보드 HTML 다운로드 · LJY_medical_expenses" width="28" height="28"></a></td>
     </tr>
     <!-- JY_Gaon -->
     <tr>
       <td>가온전선</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_Gaon" title="Repository 열기 · JY_Gaon"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository 열기" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_Gaon/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <!-- AK_InBody -->
     <tr>
@@ -487,9 +493,9 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>LS Cable &amp; System</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_LScns" title="Open repository · JY_LScns"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_LScns/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
-      <td rowspan="3">Seoul National University Hospital</td>
-      <td rowspan="3" align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · EJ_SNUH" width="28" height="28"></a></td>
-      <td rowspan="3" align="center"><a href="https://hsc-class02.github.io/EJ_SNUH/" title="Dashboard · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · EJ_SNUH" width="28" height="28"></a></td>
+      <td>Seoul National University Hospital</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/EJ_SNUH" title="Repository · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · EJ_SNUH" width="28" height="28"></a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/EJ_SNUH/" title="Dashboard · EJ_SNUH"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · EJ_SNUH" width="28" height="28"></a></td>
       <td rowspan="3" align="center" width="72" nowrap><a href="https://github.com/HSC-Class01/jeeyoun_portfolio" title="Portfolio Code · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-code-03.svg" alt="Portfolio Code" width="28" height="28"></a>&#8288;&nbsp;&#8288;<a href="https://jinawinwin.vercel.app/" title="Portfolio · jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/portfolio-profile-02.svg" alt="Portfolio" width="28" height="28"></a></td>
       <td rowspan="3" align="center"><a href="https://www.linkedin.com/in/jinawinwin/" title="수업목표 LinkedIn · @jinawinwin"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/linkedin-circle.webp" alt="LinkedIn · 수업목표" width="28" height="28"></a></td>
     </tr>
@@ -498,12 +504,18 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td>Taihan Cable &amp; Solution</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_taihan" title="Open repository · JY_taihan"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_taihan/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
+      <td>National Health Insurance medical expenses</td>
+      <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses" title="Repository · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · LJY_medical_expenses" width="28" height="28"></a></td>
+      <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses/raw/refs/heads/main/index.html" title="Dashboard HTML download · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard HTML download · LJY_medical_expenses" width="28" height="28"></a></td>
     </tr>
     <!-- JY_Gaon -->
     <tr>
       <td>Gaon Cable</td>
       <td align="center"><a href="https://github.com/HSC-Class02/JY_Gaon" title="Open repository · JY_Gaon"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Open repository" width="28" height="28"></a></td>
       <td align="center"><a href="https://hsc-class02.github.io/JY_Gaon/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
+      <td>&nbsp;</td>
     </tr>
     <!-- AK_InBody -->
     <tr>
