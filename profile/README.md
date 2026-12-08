@@ -61,7 +61,7 @@ Portfolio 칸의 보라색 **코드 폴더**는 GitHub 소스 저장소, **프�
       <td align="center"><a href="https://hsc-class02.github.io/JY_taihan/" title="Dashboard 열기"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard 열기" width="28" height="28"></a></td>
       <td>의료비 통계</td>
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses" title="Repository · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · LJY_medical_expenses" width="28" height="28"></a></td>
-      <td align="center"><a href="https://hsc-class02.github.io/LJY_medical_expenses/" title="대시보드 HTML 다운로드 · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="대시보드 HTML 다운로드 · LJY_medical_expenses" width="28" height="28"></a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/LJY_medical_expenses/" title="대시보드 열기 · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="대시보드 열기 · LJY_medical_expenses" width="28" height="28"></a></td>
     </tr>
     <!-- JY_Gaon -->
     <tr>
@@ -506,7 +506,7 @@ Click an author’s icon to visit their GitHub profile. Students should fill in 
       <td align="center"><a href="https://hsc-class02.github.io/JY_taihan/" title="Open dashboard"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Open dashboard" width="28" height="28"></a></td>
       <td>Medical expenditure statistics</td>
       <td align="center"><a href="https://github.com/HSC-Class02/LJY_medical_expenses" title="Repository · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/repository-01.svg" alt="Repository · LJY_medical_expenses" width="28" height="28"></a></td>
-      <td align="center"><a href="https://hsc-class02.github.io/LJY_medical_expenses/" title="Dashboard HTML download · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard HTML download · LJY_medical_expenses" width="28" height="28"></a></td>
+      <td align="center"><a href="https://hsc-class02.github.io/LJY_medical_expenses/" title="Dashboard · LJY_medical_expenses"><img src="https://raw.githubusercontent.com/HSC-Class02/.github/main/profile/assets/link-badges/dashboard-02.svg" alt="Dashboard · LJY_medical_expenses" width="28" height="28"></a></td>
     </tr>
     <!-- JY_Gaon -->
     <tr>
